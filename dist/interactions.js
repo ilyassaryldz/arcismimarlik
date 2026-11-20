@@ -54,8 +54,10 @@ document.querySelectorAll('.reference-track').forEach(track=>{const first=track.
  const imgs=[...hero.querySelectorAll('.hero-media img')],dots=[...hero.querySelectorAll('.hero-dots button')],cap=document.getElementById('hero-caption');
  const calm=matchMedia('(prefers-reduced-motion: reduce)');
  let i=0,timer;
+ function load(im){if(im&&!im.getAttribute('src')&&im.dataset.src)im.src=im.dataset.src;}
+ if(document.readyState==='complete')imgs.forEach(load);else addEventListener('load',()=>imgs.forEach(load),{once:true});
  function go(n){
-  i=(n+imgs.length)%imgs.length;
+  i=(n+imgs.length)%imgs.length;load(imgs[i]);
   imgs.forEach((im,k)=>im.classList.toggle('is-active',k===i));
   dots.forEach((d,k)=>d.setAttribute('aria-current',k===i?'true':'false'));
   if(cap)cap.textContent=imgs[i].dataset.caption||'';

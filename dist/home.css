@@ -97,7 +97,7 @@ footer{border-top:1px solid #d9d3c8;padding:30px 0 40px}
 .portfolio-card.stagger{margin-top:65px}
 @media(max-width:700px){.portfolio-card.stagger{margin-top:0}}
 .portfolio-filters{display:flex;flex-wrap:wrap;gap:10px;margin:34px 0 4px}
-.portfolio-filters button{font:500 13px 'DM Sans',Arial,sans-serif;letter-spacing:.04em;padding:10px 22px;border:1px solid #cfc6b8;border-radius:999px;background:transparent;color:var(--ink);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.portfolio-filters button{font:500 13px var(--sans);letter-spacing:.04em;padding:10px 22px;border:1px solid #cfc6b8;border-radius:999px;background:transparent;color:var(--ink);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
 .portfolio-filters button:hover{border-color:var(--ink)}
 .portfolio-filters button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
 .portfolio-filters button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}

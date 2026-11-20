@@ -30,3 +30,5 @@
 .project-cta .button:hover{background:#efa057}
 @media(max-width:700px){.project-gallery{column-count:1}.project-gallery .pg-item:first-child{column-span:none}.project-pager{grid-template-columns:1fr}.project-pager a+a{text-align:left;border-left:0;border-top:1px solid var(--line);padding-left:0}.project-pager a:first-child{padding-right:0}.detail-page header.nav{padding-bottom:12px}}
 @media(prefers-reduced-motion:reduce){.pg-item img{transition:none}.pg-item:hover img{transform:none}}
+/* Mobilde geri bağlantısı görünür kalsın (style.css 600px kuralı gizliyordu) */
+@media(max-width:600px){.detail-page .nav nav>a.back-link{display:inline-block}}
